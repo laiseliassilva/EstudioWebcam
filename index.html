@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estúdio Criativo Simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section>
+    <h2>Ferramentas</h2>
+
+    <label>Filtro:</label>
+    <select id="filtro">
+      <option value="none">Normal</option>
+      <option value="grayscale(100%)">Preto e Branco</option>
+      <option value="sepia(100%)">Sépia</option>
+    </select>
+    <br>
+
+    <label><input type="checkbox" id="audio"> Gravar com áudio</label>
+    <br>
+
+    <button id="ligar">Ligar Câmera</button>
+    <button id="tirarFoto">Tirar Foto</button>
+    <button id="gravar">Gravar</button>
+    <button id="parar">Parar</button>
+    <button id="pausar">Pausar</button>
+
+    <p id="feedback"></p>
+  </section>
+
+  <section>
+    <h2>Ao Vivo</h2>
+    <video id="webcam" autoplay muted></video>
+  </section>
+
+  <section>
+    <h2>Resultado</h2>
+    <h4>Foto:</h4>
+    <img id="fotoResultado" alt="foto tirada">
+    <h4>Vídeo gravado:</h4>
+    <video id="videoResultado" controls></video>
+  </section>
+
+<section>
+    <h2>Resultado</h2>
+    <h4>Foto:</h4>
+    <img id="fotoResultado" alt="foto tirada">
+  
+    <h4>Vídeo gravado:</h4>
+    <video id="videoResultado" controls></video>
+  
+    <button id="download">Baixar</button> //botão de download do vídeo 
+  </section>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>

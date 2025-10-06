@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    display: grid;
+    grid-template-columns: 280px 1fr 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  section {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+  }
+  
+  h2 { margin-top: 0; }
+  
+  video, img {
+    width: 320px;
+    height: 240px;
+    background: #000;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  button, select {
+    margin: 5px 0;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: #fff;
+  }
+  
+  #feedback {
+    color: #1a8a3b;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
